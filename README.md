@@ -11,4 +11,12 @@ while mumbling that they are just checking it is still good. The dog will
 take the blame at breakfast — but the light has counted every check since
 midnight.
 
-Running `main.ts` writes the single entry line to `/output/entry.txt`.
+## Run
+
+```sh
+node main.ts
+```
+
+That writes the single entry line (UTF-8, under the 160-character limit)
+to `/output/entry.txt`, creating `/output` first if needed. No
+dependencies.
